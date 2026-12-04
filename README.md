@@ -17,7 +17,26 @@
 
 Plan the day, tick off what you've done and keep every note right next to the dates it belongs to.
 
-<!-- Screenshots: add images to images/ and list them here -->
+## Screenshots
+
+<p>
+  <img src="images/01-month.jpg" width="200"/>
+  <img src="images/02-day.jpg" width="200"/>
+  <img src="images/03-week.jpg" width="200"/>
+  <img src="images/04-year.jpg" width="200"/>
+</p>
+<p>
+  <img src="images/05-event-details.jpg" width="200"/>
+  <img src="images/06-notes.jpg" width="200"/>
+  <img src="images/09-settings.jpg" width="200"/>
+</p>
+
+**Dark theme**
+
+<p>
+  <img src="images/07-month-dark.jpg" width="200"/>
+  <img src="images/08-day-dark.jpg" width="200"/>
+</p>
 
 ## Features
 
